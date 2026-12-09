@@ -1,12 +1,13 @@
 ---
 title: Extension stores
 titleTemplate: Guides
-description: Add an extension store to your Suwayomi server so its extensions install without per-extension trust warnings.
+description: Add an extension store to your Suwayomi server so its extensions appear on the Extensions tab.
 ---
 
 # Extension stores
 
 An extension store is a catalog of extensions your Suwayomi server can install from.
+Stores are a server setting, so every client connected to your server sees the extensions they offer.
 
 ## Add a store
 
@@ -15,10 +16,7 @@ An extension store is a catalog of extensions your Suwayomi server can install f
 
 You can also reach this screen from the extension stores icon in the Extensions tab toolbar.
 
-::: tip Older servers
-Extension stores need Suwayomi v2.3.2223 or newer. On an older server this screen is disabled and the Extensions tab shows **Update your Suwayomi server to manage extensions** instead; updating the server is the only fix.
-:::
+## Adult content
 
-## Trust and content ratings
-
-Extensions from a store you've added install without a per-extension trust warning, since your server already trusts the store's signing key. Those extensions also carry content ratings, so the **Show NSFW extensions and sources** setting applies to them like any other extension.
+Extensions from a store follow the same **Show NSFW extensions and sources** setting as any other extension.
+See [Browse: sources & extensions](/docs/guides/browse-and-extensions#nsfw-and-language-filters).

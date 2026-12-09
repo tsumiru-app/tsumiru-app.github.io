@@ -7,39 +7,50 @@ description: Connect AniList, MyAnimeList, and other trackers your Suwayomi serv
 # Tracking
 
 Tsumiru can update your reading trackers as you read.
-Connect the services your Suwayomi server supports, bind a tracker to a series, and Tsumiru keeps its progress in step with what you read in the app.
+Connect the trackers your Suwayomi server supports, bind one to a series, and Tsumiru keeps its chapter count in step with what you read.
 
 The trackers themselves are configured on your server.
-Tsumiru signs in to them through the server and drives them from the manga page, so anything your Suwayomi server supports, such as **AniList** and **MyAnimeList**, is available here.
+Tsumiru signs in to them through the server and works from the series page, so any tracker your server supports, such as AniList or MyAnimeList, is available here.
 
 ## Sign in to a tracker
 
-Open **Settings → Tracking** and sign in to the services you want to use.
-Each one opens its own login in your browser. Approve it, and Tsumiru reconnects with the tracker linked.
+Open **Settings → Tracking** and tap the tracker under **Trackers**.
+Each one opens its own login in your browser.
+Approve it, and Tsumiru reconnects with the tracker linked.
 
-You only sign in once per service.
-A connected tracker stays available to bind to any series in your library.
+You sign in once per tracker.
+A connected tracker stays available for any series in your library.
 
 ## Bind a tracker to a series
 
 On a series page, tap **Tracking**.
-Search the connected service for the matching entry and select it to bind it to this series.
+Search for the matching entry and tap **Track** to bind it.
+Tap **Track privately** to bind it as a private entry.
 You can bind more than one tracker to the same series.
 
-Once bound, the same panel shows the tracking record and lets you edit it:
+Once bound, the tracking panel shows the record and lets you edit it:
 
-* **Status**: reading, completed, on hold, dropped, plan to read.
-* **Score**: your rating, in whatever scale the service uses.
-* **Chapters read**: your progress, shown against the tracker's chapter total when it has one. Tsumiru keeps it up to date as you read (see below); tap it to set the count by hand.
+* **Status**: your status on the tracker, using the options it offers.
+* **Score**: your rating, on the tracker's scale.
+* **Chapters read**: your progress, shown against the tracker's total when it has one.
+  Tap it to set the count by hand.
+* **Start date** and **Finish date**.
+
+Use **Change entry** to bind a different entry, or **Remove tracking** to unbind.
+Removing offers to delete the entry from the tracker too.
 
 ## Progress updates as you read
 
-When you read or mark chapters read, Tsumiru updates the bound tracker's chapter count automatically.
-Marking chapters read in bulk, from the library or the updates list, counts too.
+Two toggles under **Settings → Tracking** control when Tsumiru pushes your progress:
 
-This works offline as well.
-Chapters you read with no connection update your trackers the next time you reconnect to the server.
+* **Update progress after reading** sends the chapter count when you finish reading a chapter.
+* **Update progress when marking as read** sends it when you mark a chapter read yourself.
+  It does not apply to bulk mark as read, from the library or the updates list.
+
+Chapters you read with no connection are sent to your trackers the next time you reconnect to the server.
 
 ## Migrating a series
 
-Tracker links carry over when **Migrate tracking** is enabled. It is enabled by default.
+Tracker links move to the new entry only when **Migrate tracking** is on in the **Data to migrate** options.
+It is off by default.
+See [Migrate manga between sources](/docs/guides/source-migration#data-to-migrate).

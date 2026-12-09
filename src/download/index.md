@@ -16,36 +16,57 @@ import Changelog from "@theme/components/Changelog.vue";
 
 # Download
 
-The latest version of **Tsumiru** was released **<ReleaseDate type="stable" />**. Pick your platform below. Tsumiru runs on **Android, iOS ([sideloaded](/docs/guides/install-ios)), Windows, macOS, Linux, and the web**.
+The latest version of **Tsumiru** was released **<ReleaseDate type="stable" />**.
+Pick your platform below.
+Tsumiru runs on **Android, iOS ([sideloaded](/docs/guides/install-ios)), Windows, macOS, Linux, and the web**.
 
-Tsumiru is a client for a [Suwayomi server](/docs/guides/getting-started), so you'll need one running to read. New to it? Start with [Getting started](/docs/guides/getting-started).
+Tsumiru is a client for a [Suwayomi server](/docs/guides/getting-started), so you need one running to read.
+If you're new to it, start with [Getting started](/docs/guides/getting-started).
 
 <DownloadButtons />
 
 ::: tip Stay up to date on Android
-Tsumiru signs every release with the same key, so updates install cleanly over the top.
-For automatic updates, add Tsumiru to [Obtainium](https://github.com/ImranR98/Obtainium) and it installs new releases straight from GitHub.
+Android builds from GitHub can install new releases from inside the app.
+See [Updating Tsumiru](/docs/guides/updating).
+You can also track Tsumiru with [Obtainium](https://github.com/ImranR98/Obtainium).
 <a href="obtainium://app/%7B%22id%22%3A%22io.github.aaronbamblett.tsumiru%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FSuwayomi%2FSuwayomi-Tsumiru%22%2C%22author%22%3A%22Suwayomi%22%2C%22name%22%3A%22Tsumiru%22%7D"><img src="/img/badge_obtainium.png" alt="Get it on Obtainium" width="161" height="48"></a>
 :::
 
 ## On Linux
 
-The recommended way to run Tsumiru on Linux is the **Flatpak**. It installs from our own signed repo (not Flathub), integrates with your desktop, and **auto-updates**:
+The Flatpak is the recommended way to run Tsumiru on Linux.
+It's on Flathub as `app.tsumiru.Tsumiru`, and it **auto-updates** through `flatpak update` or your software center:
+
+```sh
+flatpak install flathub app.tsumiru.Tsumiru
+```
+
+[View Tsumiru on Flathub](https://flathub.org/apps/app.tsumiru.Tsumiru).
+Flathub can lag a GitHub release by a few days.
+
+You can also install from the Tsumiru Flatpak repo, which publishes new releases directly:
 
 ```sh
 flatpak remote-add --if-not-exists tsumiru https://flatpak.tsumiru.app/index.flatpakrepo
 flatpak install tsumiru app.tsumiru.Tsumiru
 ```
 
-> Added the `tsumiru` remote before? Update its URL with `flatpak remote-modify --url=https://flatpak.tsumiru.app tsumiru`. Existing `io.github.aaronbamblett.tsumiru` installations keep receiving updates. No reinstall is needed.
+> If you added the `tsumiru` remote before, update its URL with `flatpak remote-modify --url=https://flatpak.tsumiru.app tsumiru`.
+> Existing `io.github.aaronbamblett.tsumiru` installations keep receiving updates, with no reinstall needed.
 
-Then launch it from your app menu, or with `flatpak run app.tsumiru.Tsumiru`. Updates arrive with `flatpak update` (or automatically via your software centre).
+Then launch it from your app menu, or with `flatpak run app.tsumiru.Tsumiru`.
 
-For a portable single file, grab the **Linux (AppImage)** above: `chmod +x` it and run. It needs no repo and no install step. To update it, use [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate), which downloads only the parts that changed.
+For a portable single file, download the **Linux (AppImage)** above.
+Run `chmod +x` on it, then run it.
+It needs no repo and no install step.
+The AppImage updates from inside the app, as described in [Updating Tsumiru](/docs/guides/updating).
 
 ## On iOS
 
-The iOS build is **unsigned** and requires **iOS 14 or later**. Apple requires apps to be signed to your own account before they'll run, so it can't be installed by just opening the file. The [installing on iOS](/docs/guides/install-ios) guide walks through the sideloading tools (SideStore, AltStore, Feather, TrollStore) and the upkeep each one needs.
+The iOS build is **unsigned** and requires **iOS 14 or later**.
+iOS only runs apps signed to an Apple account, so you can't install it by opening the file.
+Sideload it with SideStore, AltStore, Feather, or TrollStore.
+The [installing on iOS](/docs/guides/install-ios) guide covers each tool.
 
 <IosSources />
 

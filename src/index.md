@@ -1,7 +1,7 @@
 ---
 title: "Tsumiru: offline manga & webtoon reader for Suwayomi"
 titleTemplate: false
-description: Free, open-source manga, manhwa and webtoon reader for your Suwayomi server. A Tachiyomi and Mihon alternative that reads offline on every platform.
+description: Free, open-source manga, manhwa, and webtoon reader for your Suwayomi server. A Tachiyomi and Mihon alternative that reads offline on Android, iOS and desktop.
 layout: home
 
 hero:
@@ -30,7 +30,7 @@ features:
     link: /docs/guides/getting-started
     linkText: Start reading
   - title: Every device
-    details: Native builds for Android, iOS (sideloaded), Windows, macOS, and Linux, plus a web client you can open anywhere.
+    details: Native builds for Android, iOS (sideloaded), Windows, macOS, and Linux, plus a web client you can open anywhere. Android APK, Windows, and Linux AppImage builds install updates from inside the app.
     icon: <svg height="24" width="24" viewBox="0 -960 960 960" fill="var(--vp-c-brand-1)" xmlns="http://www.w3.org/2000/svg"><path d="M160-120v-80h80v-440q0-33 23.5-56.5T320-720h480q33 0 56.5 23.5T880-640v440h80v80H160Zm-80-80v-80h40v80H80Zm240 0h480v-440H320v440Zm0 0v-440 440Z"/></svg>
     link: /download/
     linkText: Get the apps

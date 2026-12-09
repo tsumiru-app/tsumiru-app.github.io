@@ -70,8 +70,8 @@ onMounted(() => {
       <strong>universal</strong> APK unless you know your device's ABI.
       Per-architecture builds are on the
       <a :href="releasePageUrl" target="_blank" rel="noopener">release page</a>.
-      The iOS build is unsigned — see
-      <a href="/docs/guides/install-ios">installing on iOS</a> before downloading it.
+      The iOS build is unsigned, so read
+      <a href="/docs/guides/install-ios">installing on iOS</a> before you download it.
     </span>
   </div>
 </template>

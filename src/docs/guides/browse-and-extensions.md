@@ -6,90 +6,121 @@ description: Install manga source extensions on your Suwayomi server from Tsumir
 
 # Browse: sources & extensions
 
-The **Browse** tab has three sections. **Sources** lists what you can browse, **Extensions** installs the extensions that provide those sources, and **Migrate** moves library entries away from a broken source. See [Migrate manga between sources](/docs/guides/source-migration).
+The **Browse** tab has three sections.
+**Sources** lists what you can browse.
+**Extensions** installs the extensions that provide those sources.
+**Migrate** moves library entries away from a broken source.
+See [Migrate manga between sources](/docs/guides/source-migration).
 
-**Extensions don't install into Tsumiru — they install onto your Suwayomi server.** Install an extension from your phone and its sources appear on the desktop and web apps too, because every client shares the server's set.
+Extensions install onto your Suwayomi server, not into Tsumiru.
+An extension you install from your phone also adds its sources to the desktop and web apps, because every client shares the server's set.
 
 ## The Extensions tab
 
-Extensions are listed in groups: **Updates pending** at the top, then **Installed**, then everything available, grouped by language. An inline search field at the top filters the list as you type.
+Extensions appear in groups.
+**Updates pending** comes first, then **Installed**, then everything available, grouped by language.
+The search field at the top filters the list as you type.
+Pull down the list to make the server check for updates.
 
-* **Install**: tap **Install** on the extension's row. Its source appears in the Sources tab right away (installing an extension also enables its language for you, so the new source isn't hidden by the language filter).
-* **Update**: rows with a pending update show an **Update** button. Pull down on the list to make the server re-check for updates.
-* **Uninstall**: tap **Uninstall** on an installed row. A row with an update waiting shows **Update** in that spot instead, and keeps **Uninstall** in its overflow menu.
-* **Reinstall**: an installed row with no update waiting has a restart icon beside it with a **Reinstall** tooltip; on a row with an update, **Reinstall** is in the overflow menu instead. It uninstalls the extension and installs it again, which repairs one that installed without any working sources, or one that keeps offering an update that never applies.
-* **Obsolete** (in red) means the extension was removed from its store. It may keep working for a while, but the only action left is to uninstall it.
+* To install an extension, tap **Install** on its row.
+* When an update is pending, the row shows **Update**, and **Uninstall** moves into the row's overflow menu.
+* Without a pending update, an installed row shows **Uninstall**.
+* To repair an extension that has no working sources, or one that keeps offering an update that never applies, use **Reinstall**.
+  Without a pending update, it is the restart icon beside the row, with a **Reinstall** tooltip.
+  With a pending update, it is in the overflow menu.
+* **Obsolete** means the extension was removed from its store.
+  Uninstall it when you no longer need it.
 
-**Update all** installs every pending extension update. Open an extension's menu and choose **Extension info** to inspect its details.
+Tap **Update all** in the **Updates pending** group to install every pending update.
+To see an extension's details, open its menu and choose **Extension info**.
 
-Extensions with adult content are marked **18+** in red.
+Extensions with adult content are marked **18+**.
 
 ### Install from a file
 
-If you have an extension as an `.apk` file that isn't in any store: on the Extensions tab, tap the **+** icon in the toolbar and pick the file. It uploads to your server and installs like any other extension.
+To install an extension that isn't in any store, tap the **+** icon in the Extensions tab toolbar and choose an `.apk` file.
+The file uploads to your server and installs like any other extension.
 
 ## Extension stores
 
-The Extensions tab lists whatever the stores configured on your server provide. If it's empty, no store is set yet.
+The Extensions tab lists the extensions from the stores configured on your server.
+If the tab shows **No extensions found**, no store is set or none of them offer extensions.
 
-Add one under **Settings → Browse → Extension stores**, or from the extension stores icon in the Extensions tab toolbar. Stores are a server setting, so one you add applies to every client connected to your server. See the [Extension stores guide](/docs/guides/adding-sources) for how trust and content ratings work.
-
-::: tip Older servers
-Managing extensions needs [a server new enough for Extension stores](/docs/guides/adding-sources). On an older server the Extensions tab shows **Update your Suwayomi server to manage extensions** instead, and the settings row is disabled until you update.
-:::
+Add a store under **Settings → Browse → Extension stores**, or from the store icon in the Extensions tab toolbar.
+Stores are a server setting, so a store you add applies to every client connected to your server.
+See [Extension stores](/docs/guides/adding-sources) for how to add one.
 
 ## NSFW and language filters
 
-Two controls decide what Browse shows you:
+Two controls decide what Browse shows you.
 
-* **NSFW**: **Settings → Browse → Show NSFW extensions and sources** hides 18+ extensions and their sources when off.
-
-  ::: warning Best effort
-  This filter relies on extensions being flagged correctly. It doesn't stop an unofficial or mislabeled extension from surfacing 18+ content.
-  :::
-
-* **Languages**: the translate icon in the Browse toolbar opens a language list. Only checked languages appear. The Sources and Extensions tabs each have their own list, so you can browse sources in two languages while still seeing every extension.
+* **Settings → Browse → Show NSFW extensions and sources** hides 18+ extensions and their sources when turned off.
+  The filter depends on each extension's adult-content flag, so an extension with a wrong flag can still show 18+ content.
+* The translate icon in the Browse toolbar opens the language list.
+  Only checked languages appear.
+  The Sources and Extensions tabs keep separate language lists, so you can browse sources in two languages while still seeing every extension.
 
 ## The Sources tab
 
-Every source from your installed extensions, with **Pinned** and **Last Used** groups at the top, then sources grouped by language. Tap a source to browse it; the **Latest** button on a row jumps straight to its newest releases. The toolbar has a **Global search** icon (below) and a **Filter sources** icon.
+Every source from your installed extensions appears here.
+**Pinned** and **Last Used** groups sit at the top, followed by sources grouped by language.
+Tap a source to browse it.
+The **Latest** button on a row opens that source's newest releases.
+The toolbar has a **Global search** icon and a **Filter sources** icon.
 
-A source's menu also offers **Open in WebView** to open its website and **Extension info** to inspect the extension that provides it.
+Open a source's menu to use **Open in WebView**, **Extension info**, **Hide source**, or **Settings**.
 
 ### Pin your favorites
 
-Tap the pin icon on a source's row to pin it. Pinned sources sit in their own group at the top of the list, and global search can be scoped to just them. Tap the pin again to unpin.
+Tap the pin icon on a source's row to pin it.
+Pinned sources appear in their own group at the top of the list.
+Tap the pin again to unpin it.
 
 ### Filter the source list
 
-The **Filter sources** icon in the toolbar opens a screen for hiding sources you never use. Each language groups its sources, and you can hide a whole language or individual sources so they drop out of the Sources tab and out of global search. It leaves your installed extensions in place — it only decides what shows up here.
+The **Filter sources** icon opens a screen where you can hide a whole language or individual sources.
+Hidden sources leave the Sources tab.
+Your installed extensions stay installed.
 
 ### Browsing a source
 
 Inside a source:
 
-* **Popular** and **Latest** chips switch listings; **Filter** switches to the source's own filtered browse.
+* The **Popular** and **Latest** chips switch between listings.
+* **Filter** opens the source's own filtered browse.
 * The search icon searches within this source.
-* On the Filter listing, the **Filter** button opens the source's filters (genre, status, and whatever else that source offers) in a sheet.
-* The display icon switches between grid and list.
-* Some sources have their own settings — if one does, a gear icon appears in its toolbar.
+* On the filtered browse, the **Filter** button opens the source's filters in a sheet.
+* The **Display** icon switches between grid and list.
+* The gear icon opens the source's **Settings**.
+  Every source has one, including Local source.
 
-**Saved searches** lets you reuse a source query and its filters. Choose **Save current search** to name the current combination. **Hide entries already in library** keeps series you already have out of source results.
+**Saved searches** keeps a query and its filters for reuse.
+Tap **Save current search** to name the current combination.
 
-**Add several at once**: long-press a cover to start selecting, tap more covers to add them, and add the whole selection to your library in one go. If any of them look like something you already have, Tsumiru pauses to ask (see [duplicate detection](/docs/faq/library#does-tsumiru-catch-duplicate-series)).
+To add several series at once, long-press a cover to start selecting, then tap more covers.
+Add the whole selection to your library in one go.
+If any of them match something you already have, Tsumiru pauses to ask.
+See [duplicate detection](/docs/faq/library#does-tsumiru-catch-duplicate-series).
+
+To keep series you already have out of source results, turn on **Settings → Browse → Hide entries already in library**.
 
 ## Global search
 
-To search every source at once, tap the **Global search** icon on the **Sources** tab, type a title, and submit. It queries each source and shows a row of results per source.
+To search every source at once, tap the **Global search** icon on the **Sources** tab, type a title, and submit.
+Each source gets its own row of results.
 
-Three chips control the scope:
+Three chips control which sources are searched:
 
-* **Pinned sources** searches only your pinned sources (shown when you have any).
-* **All** searches every enabled source.
+* **Pinned sources** searches only your pinned sources.
+  It appears when you have any.
+* **All** searches every source.
 * **Has results** hides sources that found nothing.
 
-Results already in your library appear darkened. Only sources in your enabled languages are searched; trim the language list to make global search faster.
+Results already in your library appear darkened.
 
 ## The Migrate tab
 
-The **Migrate** tab moves library entries away from a source in bulk. Pick a source and Tsumiru finds every series you have on it, then helps move them with their read progress, categories, and selected settings. See [Migrate manga between sources](/docs/guides/source-migration).
+The **Migrate** tab moves library entries away from one source in bulk.
+Pick a source, and Tsumiru finds every series you have on it.
+It then moves them with their read progress, categories, and the settings you choose.
+See [Migrate manga between sources](/docs/guides/source-migration).

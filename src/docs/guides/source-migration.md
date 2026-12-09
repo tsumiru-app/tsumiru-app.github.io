@@ -6,49 +6,86 @@ description: Move a series, or a whole source's worth of series, to a different 
 
 # Migrate manga between sources
 
-Sources come and go. A site shuts down, an extension breaks, or another source has better scans. Migration moves a series in your library from one source to another **without losing your place**: the new entry takes over, and your reading progress, categories, and reader settings come along.
+Migration moves a series in your library from one source to another, for example when a site shuts down, an extension breaks, or another source has better scans.
+Your place in the series comes with it.
+The new entry takes over the reading progress, categories, and reader settings.
 
-Whether you're moving one series or clearing out a dead source, it's the same flow: pick where the series should go, review the matches, then migrate or copy.
+Moving one series and clearing out a dead source follow the same flow.
+Pick where the series should go, review the matches, then migrate or copy.
 
 ## Start a migration
 
 There are three ways in:
 
-* **One series**: open it, then tap **Migrate** (the **⋮** menu on phone, the swap-arrows button on tablet and desktop).
-* **A selection**: multi-select series in your library and choose **Migrate**.
-* **A whole source**: open **Browse → Migrate** and choose a source, then select its series. The picker can sort sources and **Show obsolete only** to find dead extensions. Select-all applies to series. On desktop, sources and series appear side by side. Select the series and use **Migrate N series**.
+* One series: open it and tap **Migrate**.
+  On a phone, it's in the ⋮ menu.
+  On a tablet or desktop, it's the swap-arrows button.
+* A selection: select several series in your library and choose **Migrate**.
+* A whole source: open **Browse → Migrate** and choose a source, then select its series.
+  Use **Show obsolete only** to find sources whose extensions are gone.
+  On desktop, sources and series appear side by side.
+  Select the series and tap **Migrate {count} series**, with the count of series you selected.
 
 ## Choose the target source
 
-On phones, the **Select sources** screen opens first. On desktop, one migration window contains **Sources and options** followed by **Review matches**. Original sources are excluded from the destinations. In the source picker, move the sources you want to search from **Available** into **Selected**. The shortcuts **Select pinned**, **Select enabled**, **Select all**, and **Select none** speed this up. Tsumiru searches these sources, in the order you pick them, for a match to each series. Tap **Continue**.
+On a phone, the **Select sources** screen opens first.
+On desktop, the **Sources and options** panel comes before **Review matches**.
+Original sources are excluded from the destinations.
 
-Two helpers narrow the results: **Extra search query** appends text to every title before searching, and **Hide entries with no match** and **Hide entries without new chapters** trim the list to what's worth moving.
+Move the sources you want to search from **Available** into **Selected**.
+The **Select pinned**, **Select enabled**, **Select all**, and **Select none** shortcuts speed this up.
+Tsumiru searches the selected sources in the order you picked them, looking for a match to each series.
+Tap **Continue**.
+
+The search step has these options:
+
+* **Extra search query** adds text to every title before searching.
+* **Advanced search mode** breaks each title into keywords for a wider search.
+* **Hide entries with no match** and **Hide entries without new chapters** trim the list to what's worth moving.
 
 ## Review the matches
 
-The **Migrate** list shows each series next to the match Tsumiru found, including its **Latest chapter**. Where nothing matched, it reads **No match found**. Tap that entry to **Search manually**, or **Skip** it.
+The list shows each series next to the match Tsumiru found, with that match's **Latest chapter**.
+Where nothing matched, the entry reads **No match found**.
+Tap that entry to **Search manually**, or to **Skip** it.
 
-Run the whole list from the toolbar's **Migrate** or **Copy** actions, or handle one entry at a time from its menu with **Migrate now** and **Copy now**. All four actions ask for confirmation.
+Run the whole list from the toolbar with **Migrate** or **Copy**.
+Handle one entry at a time from its menu with **Migrate now** or **Copy now**.
 
-**Copy vs migrate**: **Copy** adds the new entry and keeps the original in your library. **Migrate** replaces the original with the new entry. Copy first if you want to check the new source before dropping the old one.
+* **Copy** adds each series on the new source and keeps the original.
+* **Migrate** moves each series to the new source and removes the original.
+
+Copy first if you want to check the new source before you drop the old one.
 
 ::: warning No undo
-**Migrate** removes the original entry when it finishes, and it can't be reversed. Double-check you picked the right target, or **Copy** instead and remove the old entry yourself once you're happy.
+**Migrate** removes the original entry, and Tsumiru can't undo that.
+Double-check the target, or use **Copy** and remove the old entry yourself once you're happy with the new one.
 :::
 
-## What carries over
+## Data to migrate
 
-The gear on the migration list opens **Data to migrate**, which decides what moves with each series:
+The gear on the migration list opens **Data to migrate**.
+It decides what moves with each series.
 
-* **Migrate chapters** (on): your read status, last-read page, and bookmarks, matched to the chapters on the new source.
-* **Migrate categories** (on): the new entry joins the old one's categories.
-* **Migrate tracking** (on): re-point your tracker links (AniList, MyAnimeList, …) at the new entry.
-* **Reader settings** (on): the series' per-series reader overrides.
-* **Keep-offline rule** (on): the series' offline download rule.
-* **Migrate downloads** (off): match downloaded chapters to the new source and carry their on-device files over. If a file cannot be reused, Tsumiru pins the matching target chapter and downloads it again. Unmatched chapters are not transferred, and removing the original can remove those device copies. Leave this off if you prefer fresh downloads from the new source.
+* **Migrate chapters** is on by default.
+  It carries your read status, last-read page, and bookmarks, matched to the chapters on the new source.
+* **Migrate categories** is on by default.
+  The new entry joins the old entry's categories.
+* **Migrate tracking** is off by default.
+  It moves your tracker links (AniList, MyAnimeList, and others) to the new entry.
+* **Reader settings** is on by default.
+  It carries the series' per-series reader overrides.
+* **Keep-offline rule** is on by default.
+  It carries the series' offline download rule.
+* **Migrate downloads** is off by default.
+  It carries downloaded files on this device over to the new entry where they match.
+  Leave it off to download fresh copies from the new source.
+* **Delete downloads of current entry after migration** is off by default.
+  Turn it on to delete the old entry's downloads once its migration finishes.
 
-A few things to know about matching:
+Notes on a series carry over with it.
 
-* **Reading progress** is matched chapter by chapter, by number first and then by name. Unmatched read status, bookmarks, or page progress block destructive migration and preserve the original. Empty or unreadable target chapter lists also block migration. The failure explains why and offers **Retry**. **Copy** can remain available for some blocked matches. Matched chapters are only marked read.
-* **Categories** are *added* to the new entry. Nothing is removed from the old one.
-* If your server sign-in expires mid-run, migration pauses (**Paused — sign in again to continue**) and picks up where it left off once you sign back in.
+If your reading progress has no match on the new source, Tsumiru stops that series and shows why.
+Chapters with progress must match before a migration can remove the original.
+The same applies when the new source returns no chapters or can't load them.
+Use **Retry** after fixing the cause, or use **Copy** to keep both entries.
