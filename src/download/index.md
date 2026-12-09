@@ -55,7 +55,6 @@ flatpak install tsumiru app.tsumiru.Tsumiru
 > Existing `io.github.aaronbamblett.tsumiru` installations keep receiving updates, with no reinstall needed.
 
 Then launch it from your app menu, or with `flatpak run app.tsumiru.Tsumiru`.
-Updates arrive with `flatpak update`, or automatically through your software center.
 
 For a portable single file, download the **Linux (AppImage)** above.
 Run `chmod +x` on it, then run it.
