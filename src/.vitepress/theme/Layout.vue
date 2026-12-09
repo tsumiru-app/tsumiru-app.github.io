@@ -27,7 +27,7 @@ provide('toggle-appearance', () => {
         </div>
         <div class="ts-hero-phone">
           <div class="ts-frame">
-            <img src="/img/hero-library.webp" alt="The Tsumiru library on Android" width="688" height="1368" fetchpriority="high">
+            <img src="/img/hero-library.webp" alt="The Tsumiru library on Android" width="688" height="1407" fetchpriority="high">
           </div>
         </div>
       </div>

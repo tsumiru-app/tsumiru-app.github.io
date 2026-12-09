@@ -1,66 +1,93 @@
 ---
 title: Downloads
 titleTemplate: Frequently Asked Questions
-description: How downloading works in Tsumiru.
+description: How server downloads and the download queue work in Tsumiru.
 ---
 
 # Downloads
 
-Downloads are performed by your **Suwayomi server**, not by Tsumiru. When you download chapters, Tsumiru tells the server to fetch them. The files are stored **on the server** and streamed to whichever device you read on. A download you start on your phone is therefore available in the desktop and web apps too.
+Your Suwayomi server does the downloading, not Tsumiru.
+When you download chapters, Tsumiru tells the server to fetch them.
+The files are stored on the server and streamed to whichever device you read on.
+A download you start on your phone is also available in the desktop and web apps.
 
-::: tip Reading without a connection?
-This page covers **server** downloads. To keep chapters **on your device** and read them with no connection to the server, see [Offline reading](/docs/guides/offline-reading).
+::: tip Offline reading
+This page covers server downloads.
+To keep chapters on your device and read them without a connection to the server, see [Offline reading](/docs/guides/offline-reading).
 :::
 
 ## How do I download chapters?
 
-* **A single chapter**: tap the download icon on the chapter row. Tap it again while it's queued to cancel, or once it's downloaded to delete it.
-* **A batch from a series**: on the series page, tap the **download** button in the toolbar and choose a preset: **Next chapter**, **Next 5 / 10 / 25 chapters**, **Unread**, or **All**.
-**Next chapter** and **Unread** follow your preferred scanlation groups for the series.
-* **Hand-picked chapters**: long-press a chapter to enter selection mode, then pick the ones you want (use **Select next 10**, **Select unread**, or **Select in between** to help), and tap the download icon in the bottom bar.
-* **Whole series from the library**: long-press a cover in the library to start selecting, tap any others you want, then tap **Download to server** in the selection toolbar.
-It offers the same choices as a single series: **Next chapter**, **Next 5 chapters**, **Next 10 chapters**, **Next 25 chapters**, **Unread**, or **All**.
-Each choice applies to every selected series on its own.
-Only the chapters your server doesn't already have are queued.
-Selecting more than one series asks you to confirm first.
+* A single chapter: tap the download icon on the chapter row.
+  Tap it again while it's queued to cancel, or once it's downloaded to delete it.
+* A batch from a series: on the series page, tap the download button in the toolbar and choose a preset: **Next chapter**, **Next 5 chapters**, **Next 10 chapters**, **Next 25 chapters**, **Unread**, or **All**.
+  **Next chapter** and **Unread** follow your preferred scanlation groups for the series.
+* Hand-picked chapters: long-press a chapter to enter selection mode, then pick the ones you want.
+  **Select next 10**, **Select unread**, and **Select in between** speed up the selection.
+  Tap the download icon in the bottom bar.
+* Whole series from the library: long-press a cover in the library to start selecting, tap any others you want, then tap **Download to server** in the selection toolbar.
+  It offers the same presets as a single series, and each preset applies to every selected series separately.
+  Only the chapters your server doesn't already have are queued.
 
-Queueing a large batch asks you to confirm first, so you don't kick off a huge download by accident.
+Queueing a large batch asks you to confirm first.
 
 ## Can I download multiple chapters or series at once?
 
-Tsumiru sets no limit of its own. How many downloads run in parallel, and any throttling, is configured on your Suwayomi server.
+Tsumiru sets no limit of its own.
+Your Suwayomi server controls how many downloads run in parallel, and any throttling.
 
 ## How do I manage what's downloading?
 
-The **Downloads** screen has two tabs: **Server** for the server queue, and **On device** for chapters saving to this device (see [Offline reading](/docs/guides/offline-reading)).
+The **Downloads** screen has two tabs.
+**Server** holds the server queue, and **On device** holds chapters saving to this device.
+See [Offline reading](/docs/guides/offline-reading).
 
-On phones, the **Server** tab is a single list under a **Queue** header that shows how many chapters are waiting, with the reminder *"Chapters the server is fetching. Long-press a row to reorder."* The chapter being fetched shows its page count (*24/25 pages*) above a thin progress bar. On this tab you can:
+On phones, the **Server** tab is a single list under a **Queue** header that shows how many chapters are waiting.
+The chapter being fetched shows its page count, such as *24/25 pages*, above a thin progress bar.
+On this tab you can:
 
-* Reorder an item by long-pressing its row and dragging it, or by dragging the handle on the right. Its menu also offers **Move to top** and **Move to bottom**.
-* **Cancel** an item from its menu, or use **Cancel all for this series** to remove that series from the queue. A row that errored gets a **Retry** entry in the same menu.
-* **Pause** / **Resume** the whole queue with the floating button on phones or the toolbar controls on desktop.
-* **Clear download queue** removes the entire queue after confirmation. This action appears when there are queued chapters and requires download permission.
+* Reorder an item by long-pressing its row and dragging it, or by dragging the handle on the right.
+  Its menu also offers **Move to top** and **Move to bottom**.
+* **Cancel** an item from its menu, or use **Cancel all for this series** to remove that series from the queue.
+  A row that errored gets a **Retry** entry in the same menu.
+* **Pause** or **Resume** the whole queue with the floating button on phones, or with the toolbar controls on desktop.
+* **Clear download queue** removes the entire queue after you confirm.
+  It appears when there are queued chapters, and it needs download permission.
 
 On desktop, queue entries are grouped by series, with selection, reordering, search, and context menus.
 
-The queue is server-side, but accounts ordinarily see entries in their own library. Accounts with user-management access can also manage other entries. These appear under **Not in your library** when **Only my downloads** is enabled. The on-device queue is per device, and it can be paused and resumed too.
+The queue lives on the server, but each account usually sees the entries for its own library.
+Accounts with user-management access can also manage other entries.
+These appear under **Not in your library** when **Only my downloads** is off.
+The on-device queue belongs to each device, and you can pause and resume it too.
 
 ## Can Tsumiru download new chapters automatically?
 
-In **Settings → Downloads → Server → Auto-download**, turn on **Download new chapters**. You can set a **Chapter download limit**, and **Ignore automatic chapter downloads for entries with unread chapters** skips series you're behind on.
+In **Settings → Downloads → Server → Auto-download**, turn on **Download new chapters**.
+Set **Chapter download limit** to cap how many new chapters are downloaded.
 
-You can also choose **which categories** download on their own, so only the ones you pick fetch new chapters automatically.
+Turn on **Ignore automatic chapter downloads for entries with unread chapters** to skip series you are behind on.
+Turn on **Ignore re-uploaded chapters** to ignore chapters that a source has uploaded again.
 
-Tsumiru also tops up series you keep on your device: after every library update, new chapters for kept series are fetched and older chapters the keep rule no longer covers are removed. See [Offline reading](/docs/guides/offline-reading).
+Under **Categories**, tap a category to cycle it through include and exclude.
+Excluded categories take priority over included ones.
+
+Tsumiru also tops up the series you keep on your device.
+After every library update, it fetches new chapters for kept series and removes older chapters that the keep rule no longer covers.
+See [Offline reading](/docs/guides/offline-reading).
 
 ## Can it download ahead while I read?
 
-Under **Settings → Downloads → Server → Download ahead**, enable **Auto download while reading** and set **Number of unread chapters to download**. This fetches chapters to the server, separately from the device keep rules used for [offline reading](/docs/guides/offline-reading).
+Under **Settings → Downloads → Server → Download ahead**, turn on **Auto download while reading** and set **Number of unread chapters to download**.
+This fetches chapters to the server.
+It is separate from the on-device keep rules used for [offline reading](/docs/guides/offline-reading).
 
 ## Why did a download stop or fail?
 
-Because downloads run on the server, a failure usually means the server lost access to the source, or Tsumiru lost its connection to the server. Confirm your Suwayomi server is running and reachable, then **Retry** the item from the Downloads screen.
+Downloads run on the server, so a failure usually means the server lost access to the source, or Tsumiru lost its connection to the server.
+Confirm that your Suwayomi server is running and reachable, then tap **Retry** on the item in the Downloads screen.
 
 ## Where are downloaded files stored?
 
-On the **server**, in the path set under **Settings → Downloads → Server → Download location**. Tsumiru shows your series and chapters from the server's metadata, so there's nothing to manage in local files on your device.
+On the server, in the folder set under **Settings → Downloads → Server → Download location**.
+Tsumiru shows your series and chapters from the server's metadata, so you have no local files to manage on your device.

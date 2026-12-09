@@ -6,20 +6,23 @@ description: Connect to your Suwayomi server at home and away.
 
 # Reaching your server from anywhere
 
-Your Suwayomi server's local address works on your home network. To reach it over mobile data or another Wi-Fi network, use a remote address or connect back home through a VPN.
+Your Suwayomi server's local address works on your home network.
+To reach it over mobile data or another Wi-Fi network, use a remote address or connect back home through a VPN.
 
 If you haven't connected Tsumiru yet, start with [Getting started](/docs/guides/getting-started).
 
 ## Choosing how to connect
 
-Set up remote access outside Tsumiru first. Common options are:
+Set up remote access outside Tsumiru first.
+Common options are:
 
 * A reverse proxy gives you a domain with HTTPS, such as `https://manga.example.com`, and forwards requests to Suwayomi.
-  You manage the domain, certificates and access controls.
+  You manage the domain, certificates, and access controls.
 * A tunnel, such as [Cloudflare Tunnel](https://developers.cloudflare.com/tunnel/), connects your server to a public address without opening an inbound port on your router.
   You depend on the tunnel provider and still need authentication to control who can reach your server.
 * A VPN, such as Tailscale or [WireGuard](https://www.wireguard.com/), connects your device back to your home network.
-  With access to your home LAN configured, no remote address is needed: your LAN address keeps working while the VPN is connected.
+  With access to your home LAN configured, you don't need a remote address.
+  Your LAN address keeps working while the VPN is connected.
   Tailscale calls this [subnet routing](https://tailscale.com/docs/features/subnet-routers).
 
 A proxy or tunnel gives you an address you can use without connecting a VPN on each device.
@@ -33,27 +36,27 @@ If you have both a remote address and a local address, open **Settings → Conne
 1. Set **Server URL** to your remote address, such as `https://manga.example.com`.
 2. Tap **Add a local network address** to reveal the optional **Internal / LAN URL**.
 3. Enter your server's home-network address, including its port.
-   The field's placeholder is `http://192.168.1.100:4567`; use your own server's address.
+   The field's placeholder is `http://192.168.1.100:4567`.
+   Use your own server's address.
 
 Both addresses must lead to the same Suwayomi server.
 Tsumiru picks whichever is reachable and switches automatically when your network changes.
-You don't need to change the address each time you leave home.
 
 Once both addresses are set, the **Active connection** row shows **Using LAN** or **Using remote**.
 
-## A note on unencrypted HTTP
+## Unencrypted HTTP
 
 When you sign in to a remote address over plain `http://`, the **Connection** screen warns you that your sign-in and session travel in clear.
 Prefer `https://`, for example through a reverse proxy.
-Local-network addresses do not trigger this warning.
 
 If you use a VPN back to your home LAN, keep your LAN address in **Server URL**.
 You can leave **Internal / LAN URL** empty.
 
 ## When your server needs extra headers
 
-An authentication gateway, Zero Trust guard or reverse proxy may require extra headers before it lets requests through to Suwayomi.
-Cloudflare Access is a common example: its [service tokens](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/) let an app authenticate using headers.
+An authentication gateway, Zero Trust guard, or reverse proxy may require extra headers before it lets requests through to Suwayomi.
+Cloudflare Access is a common example.
+Its [service tokens](https://developers.cloudflare.com/cloudflare-one/access-controls/service-credentials/service-tokens/) let an app authenticate with headers.
 
 On the same **Connection** screen, find **Custom HTTP headers**.
 Tap **Add header** and fill in **Header name** and **Header value** with the details your gateway requires.
@@ -67,7 +70,7 @@ The connection test itself cannot reach a gated server without them, even when t
 
 ## If you can't connect
 
-* Check **Active connection** to see which address Tsumiru is actually using.
+* Check **Active connection** to see which address Tsumiru is using.
 * If you use a VPN, check that it's connected and allows access to your home LAN.
 * A `403` usually means a gateway is rejecting the request before it reaches Suwayomi.
   If the gateway requires headers, check **Custom HTTP headers** for missing or incorrect names and values.

@@ -6,7 +6,7 @@ editLink: false
 
 # Privacy policy
 
-Updated October 21, 2026.
+Updated December 9, 2026.
 
 This policy covers the Tsumiru app and tsumiru.app.
 Tsumiru is an open-source client for a [Suwayomi server](/docs/guides/getting-started) you configure.
@@ -33,7 +33,8 @@ It uses the platform's secure credential store for saved passwords, access token
 Offline storage can contain downloaded chapter images, cached covers, series metadata and reading progress.
 On-device downloads are separate copies from downloads stored on your Suwayomi server.
 
-App settings can also be included in server backups when **App settings** is selected, which is the default when creating a backup.
+Settings that Tsumiru keeps on the server are included in server backups when **Client data** is selected, which is on by default.
+Settings stored only on your device are not in a server backup.
 Debug logs, exported files, backups and information you choose to share for support may contain details about your configuration or reading activity.
 Tsumiru does not automatically upload these files to project maintainers.
 
@@ -62,11 +63,16 @@ If you install Tsumiru from Google Play, Google Play handles app updates.
 That edition does not directly check GitHub for new app versions.
 Google Play's handling of update requests is covered by Google's privacy policy.
 
-In editions distributed outside Google Play, **Check for updates** on **About** can request the latest release information from GitHub.
-On Android, **App update notifications** in **Settings → Notifications** can also check in the background if you enable it.
-This setting is off by default.
-These requests fetch release metadata and do not include your library or reading progress as request data.
+In editions other than Google Play and the server-hosted web build, the app checks GitHub for the latest release when it opens and when you tap **Check for updates** on **About**.
+The request fetches release metadata from GitHub (`https://api.github.com/repos/Suwayomi/Suwayomi-Tsumiru/releases/latest`) and compares it with the installed version.
+It does not include your library or reading progress as request data.
 GitHub receives normal network request information.
+The server-hosted web build updates with your Suwayomi server instead.
+
+On Android APK, Windows, and Linux AppImage builds, an available update can download and install from inside the app.
+On Android, **App update notifications** in **Settings → Notifications** can run the same check in the background if you enable it.
+This setting is off by default.
+
 Project and release-note links can still open GitHub in any edition.
 
 ## Connection security

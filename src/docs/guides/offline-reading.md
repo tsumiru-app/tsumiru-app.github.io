@@ -6,12 +6,19 @@ description: Download chapters to your device and keep reading with no server an
 
 # Offline reading
 
-Tsumiru can keep chapters **on your device** so you can read them with no connection to your Suwayomi server. The sources still come from Suwayomi; offline reading stores the pages on your device, so the app doesn't need to reach the server while you read.
+Tsumiru can keep chapters on your device so you can read them with no connection to your Suwayomi server.
+The sources still come from Suwayomi.
+Offline reading stores the pages on your device, so the app doesn't need to reach the server while you read.
 
-This is separate from [server-side downloads](/docs/faq/downloads). A *server download* tells your Suwayomi server to fetch a chapter and keep it **on the server**. An *offline download* copies that chapter onto **this device**. The two work together: a chapter has to be downloaded on the server before it can be saved to your device, and if it isn't yet, Tsumiru queues the server download for you automatically.
+This is separate from [server-side downloads](/docs/faq/downloads).
+A server download tells your Suwayomi server to fetch a chapter and keep it on the server.
+An offline download copies that chapter onto this device.
+A chapter has to be downloaded on the server before it can be saved to your device.
+If it isn't, Tsumiru queues the server download for you.
 
 ::: tip Where it works
-Offline reading is available on the **Android, iOS, Windows, macOS, and Linux** apps. It is not available on the **web** app, which always reads from the server.
+Offline reading is available on the Android, iOS, Windows, macOS, and Linux apps.
+It is not available on the web app, which always reads from the server.
 :::
 
 ## Getting chapters onto your device
@@ -20,85 +27,107 @@ There are two ways to save chapters offline.
 
 ### Keep a whole series offline
 
-On a series page, tap **Offline** (next to **In library**) to choose a rule. Once chapters are saved it reads **On device**. Tsumiru keeps the matching chapters on your device and checks for new matches after each library update:
+On a series page, tap **Offline** to choose a keep rule.
+Tsumiru keeps the matching chapters on your device and checks for new matches after each library update.
 
-* **Keep next 5 / 10 / 25 unread**: download the next unread chapters after your furthest-read position, following that series' own chapter sort order.
-Unread chapters already on the device remain there even if they fall outside that next-chapter window.
+* **Keep next 5 unread**, **Keep next 10 unread**, or **Keep next 25 unread**: download the next unread chapters after your furthest-read position.
+  Unread chapters already on the device stay there, even if they fall outside that window.
 * **Keep all unread**: every unread chapter.
 * **Keep all chapters**: every chapter in the series.
 
-The series page shows its current keep mode, so it's clear why chapters are being kept.
-You can also keep several series offline at once: select them in the library, choose **Keep offline**, and pick how much of each to keep.
-
-To stop keeping a series offline, open the same sheet and choose **Remove downloads**, which clears the rule and deletes that series' chapters from the device. To drop the rule but keep the files, use **Downloads → On device**, where each series offers **Stop keeping** or **Stop keeping & delete files**. Your server library is untouched either way.
+To stop keeping a series offline, open the same sheet and choose **Remove downloads**.
+That clears the rule and deletes the series' chapters from the device.
+To drop the rule but keep the files, open **Downloads → On device**.
+Each series there offers **Stop keeping** or **Stop keeping & delete files**.
+Your server library is untouched either way.
 
 ### Save individual chapters
 
-On the chapter list, each server-downloaded chapter has a **Save to device** button. Tap it to save that chapter offline; tap the filled pin to remove the device copy. Manual saves are **pinned**. Keep rules, storage limits, and age cleanup do not remove them; they remain until you remove them directly or use a command that explicitly deletes device downloads.
+Each chapter that is downloaded on the server has a save button on the chapter list.
+Tap it to save that chapter to your device.
+Tap the filled checkmark to remove the device copy.
+
+Manual saves are pinned.
+Keep rules, storage limits, and age cleanup don't remove pinned chapters.
+They stay until you remove them yourself, or until you use a command that deletes device downloads.
 
 ## Reading the chapter list
 
-Each chapter row can show **two** indicators, one for the device and one for the server:
+A chapter row shows its device state with one of these icons:
 
-| Indicator | Meaning |
+| Icon | Meaning |
 | --- | --- |
-| **Save** icon | On the server, not yet on this device; tap to save offline |
-| **Spinner** | Saving to this device (fills in as pages arrive) |
-| **Filled pin** | Saved on this device; tap to remove the device copy |
-| **Checkmark** | Downloaded on the server |
-
-So a chapter that's fully available offline shows both a **pin** (on your device) and a **checkmark** (on the server). Deleting the server download also removes the device copy.
+| Arrow circle | Not on this device. Tap to save it offline. |
+| Progress indicator | Queued or downloading to this device. Tap to cancel. |
+| Filled checkmark | Saved on this device. Tap to remove the device copy. |
+| Error icon | The save failed. Tap to retry. |
 
 ## Reading when the server is offline
 
 When Tsumiru can't reach your server, it falls back to what's stored on the device:
 
-* Your **library** shows the series you have saved offline, with their covers.
-* Opening a saved chapter reads the pages straight from the device, no network needed.
-* Your **reading progress** is saved locally and synced back to the server when you reconnect.
-* Your **category tabs** work offline too, and you can still hide or show them. A change made offline stays on this device only: it isn't sent to the server, and the server's own setting comes back at the next sync.
+* Opening a saved chapter reads the pages straight from the device, with no network needed.
+* Your reading progress is saved locally and sent to the server when you reconnect.
 
-The switch happens on its own. If the library is still trying to connect, a **View offline** button appears on the loading screen whenever there are downloads to show. Tap it to go straight to your downloaded library instead of waiting.
+If the library is still trying to connect, a **View offline** button appears when there are downloads to show.
+Tap it to go straight to your downloaded library.
 While you stay in the offline view, a banner keeps a **Go online** action in reach.
 
 Chapters you haven't saved offline aren't available until the server is reachable again.
 
-To see only what you can read offline, open the library **filter** and turn on **On device**.
+To see only what you can read offline, open the library **Filter** and turn on **On device**.
 
 ## Managing storage
 
-The **Downloads** screen has two tabs: **Server** (what your Suwayomi server is downloading) and **On device** (what's stored locally). Open **Downloads → On device** to see everything on this device: total **storage used**, and a row per series with its chapter count and size. From a series page you can **Delete on-device downloads** for that series, and individual chapters can be removed with their pin button.
-
-On phones, tap a series row to open its **Downloaded chapters** screen. On desktop, select a series to show its chapters alongside the series list. Chapters are split into **Downloading / queued**, **Downloaded**, and **Failed**. The **Server** and **On device** views remain separate. Each chapter has a **Remove from device** button, and a failed one has **Retry**, so one chapter that didn't come through can be fixed without touching the rest.
-
-You can **pause** and **resume** the on-device download queue from the same screen, so a large batch doesn't have to run all at once.
+The **Downloads** screen has two tabs.
+**Server** shows what your Suwayomi server is downloading, and **On device** shows what's stored locally.
+The **On device** tab shows **Storage used** and a row for each series with its chapter count and size.
+Select a series to see its chapters, split into **Downloading / queued**, **Downloaded**, and **Failed**.
+Each chapter has a **Remove from device** button, and a failed chapter has a **Retry** button.
+You can **Pause** and **Resume** the on-device download queue from the same screen.
 
 To configure offline storage, go to **Settings → Downloads** and open the **On device** tab:
 
 * **Storage used**: how much space your offline chapters take up.
-* **Remove all downloads**: clears every offline chapter from this device, including chapters saved manually. Your server library and server downloads are untouched.
-* **Simultaneous downloads**: how many pages download at once (1–8, default 2). Lower it on a slow or metered connection.
-* **Download over Wi-Fi only**: on by default, so background downloads don't spend mobile data. Turn it off to allow downloads on any connection.
-* **Download new chapters in the background** *(Android)*: fetch new chapters for series you keep offline without opening the app. Turning it on reveals two more:
-  * **Check interval**: how often the background check runs. It's the same schedule the new-chapter check uses (see [Notifications](/docs/guides/notifications)), so setting it in either place sets it in both.
-  * **Download files in the background**: when off, background checks only find and queue new chapters. Files download the next time you open the app.
-
-Categories can also download on their own: pick which ones under the download settings, and their new chapters are saved without you asking each time.
+* **Remove all downloads**: clears every offline chapter from this device, including chapters saved manually.
+  Your server library and server downloads are untouched.
+* **Simultaneous downloads**: how many chapters download at once, from 1 to 8.
+  The default is 2.
+  Lower it on a slow or metered connection.
+* **Download over Wi-Fi only**: on by default, so downloads don't use mobile data.
+  Turn it off to allow downloads on any connection.
+* **Download new chapters in the background** (Android only): fetch new chapters for series you keep offline without opening the app.
+  Turning it on shows two more settings:
+  * **Check interval**: how often the background check runs: 1, 2, 3, 6, 12, or 24 hours.
+    The default is 6 hours.
+    It's the same schedule as the new-chapter check in [Notifications](/docs/guides/notifications), so changing it in either place changes both.
+  * **Download files in the background**: when off, background checks only find and queue new chapters.
+    Files download the next time you open the app.
 
 ### Keeping storage in check
 
-Three optional safety nets keep offline storage from growing without limit. All are **off** by default, and none ever removes chapters you've **pinned** by hand:
+Three optional settings keep offline storage from growing without limit.
+All three are off by default, and none of them removes chapters you've pinned by hand.
 
-* **Delete finished chapters while reading**: remove an auto-kept chapter once you finish it, so storage doesn't pile up. The delete waits until you close the reader, so a chapter never disappears mid-session. Set it per device or for the server under **Settings → Downloads**. The setting names how far back to keep, from **Last read chapter** through **Fifth to last read chapter**. Choose **Second to last read chapter** or further back and a **Keep recently-read chapters downloaded** sub-toggle appears beneath it. Turn that on to re-download any of those kept chapters that go missing from the device.
-* **Limit offline storage**: set a ceiling (default 2 GB). When you go over it, the oldest auto-kept chapters are removed first.
-* **Auto-remove old downloads**: delete auto-kept chapters older than a set age (default 30 days).
+* **Delete finished chapters while reading**: remove an auto-kept chapter once you finish it.
+  The delete waits until you close the reader, so a chapter never disappears mid-session.
+  The setting names how far back to keep, from **Last read chapter** through **Fifth to last read chapter**.
+  Choose **Second to last read chapter** or further back, and a **Keep recently-read chapters downloaded** toggle appears.
+  Turn it on to re-download any of those chapters that go missing from the device.
+* **Limit offline storage**: set a ceiling, 2000 MB by default.
+  When you go over it, the oldest auto-kept chapters are removed first.
+* **Auto-remove old downloads**: delete auto-kept chapters older than a set age, with **Keep downloads for** set to 30 days by default.
 
 ## Downloading in the background
 
-On **Android**, offline downloads keep running when Tsumiru is in the background or closed. A **"Downloading chapters"** notification shows progress (and lets you keep an eye on a long batch without leaving the app open); it clears itself when the batch finishes, and a **Downloads complete** notification lets you know. Turn download notifications on or off under **Settings → Notifications** (see [Notifications](/docs/guides/notifications)).
+On Android, offline downloads keep running when Tsumiru is in the background or closed.
+A notification titled Downloading chapters shows progress.
+It clears itself when the batch finishes, and a **Downloads complete** notification tells you the batch is done.
+Turn download notifications on or off under **Settings → Notifications**, with **Download notifications**.
 
-If your connection drops mid-batch, downloading pauses and waits for the network, then resumes on its own when you're back online, picking up where it stopped. The first time you download in the background, Android may ask you to exempt Tsumiru from battery optimization so it doesn't pause long batches.
+If your connection drops mid-batch, downloading pauses and resumes when you're back online.
+When Android won't let a download run, the **On device** tab shows a banner with the reason.
+Two banners you may see are **Waiting for Wi-Fi.** and **No connection. They'll resume when it's back.**
+Tap **Retry** on the banner to start the queue again.
 
-When Android won't let a download start at all, **Downloads → On device** shows a banner naming the reason, such as *"Android's background download limit was reached. Open Tsumiru to try again."*, *"Waiting for Wi-Fi."*, or *"No connection. They'll resume when it's back."* Tap **Retry** on the banner to start the queue again there and then.
-
-On **desktop** (Windows, macOS, Linux), downloads continue as long as the app is running, including when its window is minimized.
+The first time you download in the background, Android may ask you to exempt Tsumiru from battery optimization, so it doesn't pause long batches.

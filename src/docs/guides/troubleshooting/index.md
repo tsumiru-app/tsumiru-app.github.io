@@ -1,34 +1,36 @@
 ---
 title: Troubleshooting
 titleTemplate: Guides
-description: Facing connection or app issues with Tsumiru? Here's how to troubleshoot.
+description: Check your server connection and sign-in, and collect logs for a bug report.
 ---
 
 # Troubleshooting
 
-Most Tsumiru problems are connection problems: the app can't reach your Suwayomi server, or reaches the wrong thing. Start here, then check the [FAQ](/docs/faq/general).
+Most Tsumiru problems are connection problems.
+The app can't reach your Suwayomi server, or it reaches something else.
+Start here, then check the [FAQ](/docs/faq/general).
 
 ## Server connection
 
-Tsumiru connects to your Suwayomi server over the network. Most issues trace back to the connection between the app and the server.
-
 ### Verifying your server URL
 
-1. Open **Tsumiru** and navigate to **Settings → Connection**.
-1. Confirm the server URL matches the address and port your Suwayomi server is running on (e.g. `http://192.168.1.100:4567`).
-1. Make sure you are using `http://` or `https://` as appropriate; mixing them up is a common source of connection errors.
+1. In Tsumiru, open **Settings → Connection**.
+1. Confirm the server URL matches the address and port your Suwayomi server runs on, such as `http://192.168.1.100:4567`.
+1. Check that the URL starts with the scheme your server uses, `http://` or `https://`.
+   Mixing them up is a common cause of connection errors.
 
 ### Checking that the server is reachable
 
 * Confirm the Suwayomi server is running.
-* On the same device, open a browser and navigate to the server URL. If the web UI loads, the server is up and reachable.
-* Make sure your device and the server are on the same network, or that the server is properly exposed if you are accessing it remotely.
+* On the same device, open the server URL in a browser.
+  If the web UI loads, the server is up and reachable.
+* Make sure your device and the server are on the same network, or that the server is exposed for remote access if you are away from home.
 
 ### Authentication errors
 
 If your Suwayomi server has authentication enabled:
 
-1. Navigate to **Settings → Connection** in Tsumiru.
+1. Open **Settings → Connection** in Tsumiru.
 1. Enter the correct username and password.
 1. Save and try reconnecting.
 
@@ -36,11 +38,11 @@ If your Suwayomi server has authentication enabled:
 
 ### Obtaining crash/error logs
 
-The quickest way to grab a log for a bug report is **Settings → Advanced → Copy debug log**, which copies the app's latest log to your clipboard.
+To get a log for a bug report, use **Settings → Advanced → Copy debug log**, which copies the newest part of the app log to your clipboard.
 The copy starts with a header naming your Tsumiru version and build, your server version, and your platform.
-The log itself includes connection and sign-in errors alongside everything else it records.
-If Tsumiru ever fails to start, the error screen shows the same copy button, so you can still get the log when the app won't open.
+If Tsumiru fails to start, the error screen has its own copy button, so you can still get the log when the app does not open.
+For more log history and extra detail, see [Diagnosis](/docs/guides/troubleshooting/diagnosis).
 
 ### Obtaining more logs
 
-To diagnose abnormal app behavior on Android, record device logs using a [Logcat Reader](https://github.com/darshanparajuli/LogcatReader/releases).
+To diagnose unusual app behavior on Android, record device logs with [Logcat Reader](https://github.com/darshanparajuli/LogcatReader/releases).

@@ -40,6 +40,10 @@ function defaultSidebar(): DefaultTheme.SidebarItem[] {
           link: '/docs/guides/install-ios',
         },
         {
+          text: 'Updating Tsumiru',
+          link: '/docs/guides/updating',
+        },
+        {
           text: 'Browse: sources & extensions',
           link: '/docs/guides/browse-and-extensions',
         },
@@ -50,6 +54,10 @@ function defaultSidebar(): DefaultTheme.SidebarItem[] {
         {
           text: 'Reader settings',
           link: '/docs/guides/reader-settings',
+        },
+        {
+          text: 'E-ink mode',
+          link: '/docs/guides/e-ink',
         },
         {
           text: 'Keyboard shortcuts',

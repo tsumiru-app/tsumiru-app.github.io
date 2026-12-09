@@ -1,34 +1,66 @@
 ---
 title: Categories
 titleTemplate: Guides
-description: Organize your library into categories.
+description: Organize your library into categories, hide them, and choose which ones update, filter, and open by default.
 ---
 
 # Categories
 
-Categories let you split your library into tabs (by genre, reading status, or however you like). A series can belong to more than one category.
+Categories split your library into tabs, for example by genre or reading status.
+A series can belong to more than one category.
 
 ## Manage your categories
 
-Open the **Edit category** screen from **Settings → Library → Categories** (also reachable from the **More** tab). There you can:
+Open **Settings → Library → Categories** to reach the **Edit category** screen.
+You can also reach it from the **More** tab.
+On this screen:
 
-* **Add** a category (the + button) and name it.
-* **Reorder** categories with the up/down arrows.
-* **Rename** or **delete** a category. Deleting one moves its series back to the default category.
-* Mark a category as the **default** for newly added series ("Default category when adding new manga to library").
+* Tap **Add category** to create one.
+* Drag the handle on a row to reorder categories.
+* Tap the edit icon on a row to rename it.
+* Tap the delete icon to remove a category.
+  Its series move to **Default**.
 
-The built-in default category can't be deleted.
+The built-in **Default** category can't be deleted.
+
+To make a category the one new series join, check **Default category when adding new manga to library** in its edit dialog.
+The same choice is under **Settings → Library**, in the **Categories** section, as **Default category**.
+
+With **Per-category settings for sort and filters** turned on, each category keeps its own sort and filter choices.
 
 ## Hide a category
 
-Each category has a **Hide category** toggle in the **Edit category** screen. A hidden category stays in your library and keeps its series, but its **tab no longer shows** in the Library view. Use it to keep a private or NSFW shelf off the main screen. Turn the toggle back off to bring the tab back.
+Each row on the **Edit category** screen has an eye icon.
+Its tooltip reads **Hide category**, or **Show category** when the category is already hidden.
+A hidden category keeps its series, but its tab doesn't appear in the Library.
+Use it to keep a private or NSFW shelf off the main screen.
+To see hidden categories again, turn on **Show hidden categories** in the **Group** tab of the library options.
 
-Pair this with [Incognito mode](/docs/faq/settings#does-tsumiru-have-an-incognito-mode) when you want to read without it touching your history.
+When you're offline, hiding or showing a category changes it on this device only, until you reconnect.
+
+Pair hidden categories with [Incognito mode](/docs/faq/settings#does-tsumiru-have-an-incognito-mode) when you want to read without it touching your history.
+
+## Show the All tab
+
+When you have more than one visible category, the Library shows an **All** tab that combines them.
+To hide it, open the library options and turn off **Show All tab** on the **Group** tab.
+
+## Set a default category per source
+
+Each source can have its own **Default category** for new series.
+Open the source's **Settings** and choose a category, **Use global default**, or **Always ask**.
+Single adds and bulk adds from that source both follow this choice.
 
 ## Add a series to categories
 
-Open a series, then use its **Edit category** option and tick every category you want it in (a series can be in several at once). Untick to remove it.
+Open a series and tap the edit icon, labeled **Edit category**.
+Check every category you want the series in, and uncheck any you want to remove.
 
-## Updating by category
+## Update and filter by category
 
-When viewing a specific category tab in your Library, the overflow menu offers **Category update** to refresh just that category, alongside **Global update** for everything. You can also exclude entries from updates with the skip rules in **Settings → Library**. See the [Library FAQ](/docs/faq/library).
+* **Category update** appears in the Library's overflow menu when you are viewing a category other than **Default**.
+  It refreshes only that category.
+  **Global update** refreshes everything.
+* **Categories** on the **Updates** tab filters the list by category.
+* To leave entries out of updates, use **Skip updating entries** under **Settings → Library**.
+  See the [Library FAQ](/docs/faq/library).
