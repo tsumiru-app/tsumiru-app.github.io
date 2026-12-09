@@ -76,6 +76,7 @@ Turn on **Keep screen on** under **Settings → Reader** to stop the screen from
 ## Can I use fullscreen?
 
 On Windows and Linux, press `F11` to toggle fullscreen.
+On macOS, press `Ctrl` + `⌘` + `F`.
 You can also tap **Enter fullscreen** in the reader.
 The **Toggle fullscreen** shortcut is listed under **Keyboard shortcuts**.
 

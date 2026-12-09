@@ -19,7 +19,7 @@ The shortcuts are fixed and can't be rebound.
 | `Ctrl` + `F` or `Ctrl` + `P` | Search |
 | `Ctrl` + `L` | Open library *(desktop apps only)* |
 | `Ctrl` + `J` | Open downloads *(desktop apps only)* |
-| `F11` | Toggle fullscreen *(Windows and Linux)* |
+| `F11` on Windows and Linux, `Ctrl` + `⌘` + `F` on macOS | Toggle fullscreen *(desktop apps)* |
 
 `Ctrl` + `F` and `Ctrl` + `P` open [Quick search](/docs/faq/settings#what-is-quick-search).
 They do nothing while Quick search is turned off.
