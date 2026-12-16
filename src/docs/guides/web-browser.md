@@ -1,7 +1,7 @@
 ---
 title: Using Tsumiru in a browser
 titleTemplate: Guides
-description: Run Tsumiru in a browser, either as your Suwayomi server's web interface or from a static host, and know what works differently.
+description: Run Tsumiru in a browser, served by your Suwayomi server or from a static host, and know what works differently.
 ---
 
 # Using Tsumiru in a browser
@@ -9,34 +9,24 @@ description: Run Tsumiru in a browser, either as your Suwayomi server's web inte
 Tsumiru has a browser version that runs in any modern browser and connects to your Suwayomi server.
 It reads from the server while you use it, so it has no offline reading.
 
-There are three ways to run it:
+There are two ways to run it:
 
-* **Hosted by your server:** your Suwayomi server serves Tsumiru as its own web interface, at the server's address.
-* **Custom interface:** you copy the web build into the server's `webUI` folder.
-* **Static host:** you serve the web build from any static web server, which connects to your server by address.
-
-## Run Tsumiru as your server's web interface
-
-If your server supports it, Tsumiru can be the web interface that the server serves.
-Open **Settings → Server → Web interface**.
-Set **Interface** to **Tsumiru**, then tap **Install**.
-The server then serves Tsumiru at its own address.
-
-**Update channel** picks between **Stable** and **Preview**.
-**Automatic updates** keeps the installed copy current.
-
-If the section shows **This server does not support web interface settings.**, use the Custom interface below instead.
+* **From your Suwayomi server:** you copy the web build into the server's `webUI` folder, and the server serves it at its own address.
+* **From a static host:** you serve the web build from any static web server, and it connects to your server by address.
 
 ## Serve the web build with the Custom interface
 
 Suwayomi's **Custom** interface serves whatever is in the server's `webUI` folder and never overwrites it.
 The web build can live there and open at the server's own address, with nothing else to host.
 
-1. Open **Settings → Server → Web interface** and set **Interface** to **Custom**.
+1. Set the server's interface to **Custom**.
+   In Suwayomi's WebUI, that's **Settings → WebUI → Flavor**.
+   In Tsumiru, it's **Settings → Server → Web interface → Interface**.
 2. Stop the server.
 3. Unzip the `…-web.zip` from the [latest release](https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/latest) and replace the contents of the server's `webUI` folder with it.
    `index.html` must end up directly inside `webUI`, not in a subfolder.
 4. Start the server and open its address in a browser.
+   The setup screen fills in the server address for you.
 
 The `webUI` folder sits inside the server's data folder:
 
@@ -66,7 +56,7 @@ With Simple login, the server shows its login page first.
 With UI login, Tsumiru asks you to sign in.
 A server with no authentication connects without a sign-in.
 
-If Tsumiru is the server's web interface and the server asks for a sign-in, Tsumiru shows its own login page with **Username**, **Password**, and **Log in**.
+If your server serves Tsumiru and asks for a sign-in, Tsumiru shows its own login page with **Username**, **Password**, and **Log in**.
 Your server may also show **Use invite code** or **Reset password** on that page.
 
 If the web build is served from any other address, Tsumiru signs in with **UI login** only.
@@ -96,6 +86,5 @@ These messages only appear when the web build is served from an address other th
   See [Offline reading](/docs/guides/offline-reading).
 * **No notifications.** Notifications are Android only, so the browser version has none.
   See [Notifications](/docs/guides/notifications).
-* **Updates come from where you run it.** If your server serves Tsumiru as its web interface, the server updates it.
-  A copy you placed with the Custom interface, or on your own static host, changes only when you replace its files with a newer release.
+* **Updates are manual.** A copy in your server's `webUI` folder, or on your own static host, changes only when you replace its files with a newer release.
   See [Updating Tsumiru](/docs/guides/updating).
