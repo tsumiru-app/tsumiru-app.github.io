@@ -22,7 +22,7 @@ Tsumiru can install a new version from inside the app in these builds:
 | Linux, the Flatpak from Flathub or the Tsumiru repo | No | `flatpak update` or your software center |
 | macOS | No | A new release from GitHub |
 | iOS | No | The sideloading source or a new `.ipa` |
-| Web, hosted by your Suwayomi server | No | The server, through its web interface settings |
+| Web, served from your Suwayomi server's `webUI` folder | No | Replacing the files in that folder |
 | Web, served from your own static host | No | Replacing the files on that host |
 
 Tsumiru checks the digest of each downloaded file before it installs it.
@@ -81,9 +81,5 @@ See [Install on iOS (sideloading)](/docs/guides/install-ios) for details.
 
 ## Web
 
-If your Suwayomi server installed Tsumiru as its web interface, the server updates it.
-Turn on **Automatic updates** under **Settings → Server → Web interface**, or tap **Check for update** and then **Install**.
-Pick **Stable** or **Preview** under **Update channel** to choose which releases you get.
-
-If you placed a copy of the web build with the **Custom** interface, or on your own static host, it changes only when you replace its files with a newer release.
+A copy of the web build in your server's `webUI` folder, or on your own static host, changes only when you replace its files with a newer release.
 See [Using Tsumiru in a browser](/docs/guides/web-browser).
